@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# ambientes virtuais
+.venv/
+venv/
+glenv/
+env/
+
+# saída de teste (regenerável); os GIFs/sheets de demonstração ficam versionados
+frames/smoke.png
+frames/*_[0-9][0-9].png
